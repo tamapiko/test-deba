@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Pokémon Sleep Companion",
+  "description": "A web application inspired by Pokémon GO Plus + to track your sleep and discover which Pokémon visited you during the night. Uses the Gemini API to generate a unique sleep report.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
